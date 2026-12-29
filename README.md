@@ -23,10 +23,10 @@ A Python-based command-line application to manage daily expenses, track spending
 📂 Project Structure
 
 Personal-Expense-Tracker/
-│
-├── expense_tracker.py
-├── expenses.json
-└── README.md
+
+- expense_tracker.py
+- expenses.json
+- README.md
 
 ▶️ How to Run
 
